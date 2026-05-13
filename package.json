@@ -1,5 +1,5 @@
 {
-  "name": "playwright-test-core",
+  "name": "@adriansebastiann/playwright-test-core",
   "version": "1.0.0",
   "description": "Reusable Playwright test automation core library",
   "main": "dist/index.js",
@@ -22,5 +22,12 @@
   },
   "peerDependencies": {
     "@playwright/test": ">=1.40.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adriansebastiann/playwright-test-core.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }
